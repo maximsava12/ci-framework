@@ -15,6 +15,7 @@ ansibletest
 ansibletests
 ansibleuser
 ansiblevars
+aodh
 APIs
 apiversion
 apivips
@@ -102,6 +103,7 @@ clusterimagepolicy
 clusterimageset
 clusterpool
 ClusterServiceVersion
+cmctl
 cmd
 cn
 cni
@@ -140,6 +142,7 @@ ctx
 customizations
 cve
 dashboard
+datadownload
 dataplane
 dataplanedeployments
 dataplanenodeset
@@ -350,6 +353,7 @@ lajly
 LDAP
 ldp
 libguestfs
+libnmstate
 libvirt
 libvirtd
 libvirterror
@@ -361,6 +365,7 @@ ljaumtayojy
 lkid
 LLM
 lmxpynzpcnrdcmfkbwluihnvy
+loadbalancers
 localhost
 localnet
 logfile
@@ -449,6 +454,7 @@ nodetemplate
 noop
 nopasswd
 NoValidHost
+noVNC
 nsawvudc
 ntp
 num
@@ -592,6 +598,7 @@ rhy
 rnkhwaejdughvnuzsdz
 ro
 rolename
+rollout
 rootdevicehints
 rootfs
 rosenfeld
@@ -711,6 +718,7 @@ Velero
 venv
 veth
 vexxhost
+vhost
 virbr
 virsh
 virt

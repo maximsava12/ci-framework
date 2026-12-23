@@ -16,7 +16,7 @@
   block:
     - name: Call repo setup
       ansible.builtin.import_role:
-        name: repo_setup
+        name: cifmw.general.repo_setup
       vars:
         cifmw_repo_setup_output: "/etc/yum.repos.d/"
 
@@ -34,13 +34,14 @@
 
     - name: Build edpm and ipa images
       ansible.builtin.include_role:
-        name: edpm_build_images
+        name: cifmw.general.edpm_build_images
       vars:
         cifmw_edpm_build_images_via_rpm: false
         cifmw_edpm_build_images_tag: "{{ pr_sha }}"
         cifmw_edpm_build_images_push_container_images: true
         cifmw_edpm_build_images_push_registry: "{{ cifmw_rp_registry_ip | default('localhost') }}:5001"
         cifmw_edpm_build_images_push_registry_namespace: ""
+        cifmw_edpm_build_images_push_registry_scheme: 'http'
         cifmw_edpm_build_images_bootc_repo: "{{ cifmw_rp_registry_ip | default('localhost') }}:5001/edpm-bootc"
 
     - name: Set build images output
